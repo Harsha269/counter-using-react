@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  
+  align-items: center;
+  height: 70px;
+  background-color: aqua;
+}
+
+.navbar ul{
+  display: flex;
+  list-style: none;
+  gap: 3rem;
+  
+}
+/* .navbar1{
+ text-align: center;
+ height: 50px;
+ width: 100%;
+ 
+} */
+ .navbar1{
+  display: flex;
+  gap: 3rem;
+  list-style: none;
+  
+  
+ }
